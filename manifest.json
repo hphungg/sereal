@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "Sereal",
+    "version": "1.0",
+    "description": "A simple extension to translate selected text on any webpage. Made by @hphungg.",
+    "permissions": ["activeTab", "storage", "scripting"],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "assets/icon.png"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "icons": {
+        "16": "assets/icon.png",
+        "32": "assets/icon.png",
+        "48": "assets/icon.png",
+        "128": "assets/icon.png"
+    },
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["content.js"]
+        }
+    ]
+}
